@@ -2,7 +2,7 @@ module github.com/jumeng/einox-examples
 
 go 1.26.1
 
-require github.com/jumeng/einox v0.6.0
+require github.com/jumeng/einox v0.7.0
 
 require (
 	cloud.google.com/go/auth v0.10.0 // indirect
@@ -35,20 +35,20 @@ require (
 	github.com/chromedp/chromedp v0.13.3 // indirect
 	github.com/chromedp/sysutil v1.1.0 // indirect
 	github.com/cloudwego/base64x v0.1.6 // indirect
-	github.com/cloudwego/eino v0.9.19 // indirect
-	github.com/cloudwego/eino-ext/components/model/claude v0.1.25 // indirect
+	github.com/cloudwego/eino v0.9.23 // indirect
+	github.com/cloudwego/eino-ext/components/model/claude v0.1.26 // indirect
 	github.com/cloudwego/eino-ext/components/model/openai v0.1.13 // indirect
-	github.com/cloudwego/eino-ext/components/tool/bingsearch v0.0.0-20260916065400-2607f61e807f // indirect
-	github.com/cloudwego/eino-ext/components/tool/browseruse v0.0.0-20260916065400-2607f61e807f // indirect
-	github.com/cloudwego/eino-ext/components/tool/commandline v0.0.0-20260916065400-2607f61e807f // indirect
-	github.com/cloudwego/eino-ext/components/tool/duckduckgo v0.0.0-20260916065400-2607f61e807f // indirect
-	github.com/cloudwego/eino-ext/components/tool/duckduckgo/v2 v2.0.0-20251114071555-14756a18ad37 // indirect
-	github.com/cloudwego/eino-ext/components/tool/googlesearch v0.0.0-20260916065400-2607f61e807f // indirect
-	github.com/cloudwego/eino-ext/components/tool/httprequest v0.0.0-20260916065400-2607f61e807f // indirect
+	github.com/cloudwego/eino-ext/components/tool/bingsearch v0.0.0-20261119070410-f11cd68188c3 // indirect
+	github.com/cloudwego/eino-ext/components/tool/browseruse v0.0.0-20261119070410-f11cd68188c3 // indirect
+	github.com/cloudwego/eino-ext/components/tool/commandline v0.0.0-20261119070410-f11cd68188c3 // indirect
+	github.com/cloudwego/eino-ext/components/tool/duckduckgo v0.0.0-20261119070410-f11cd68188c3 // indirect
+	github.com/cloudwego/eino-ext/components/tool/duckduckgo/v2 v2.0.0-20261119070410-f11cd68188c3 // indirect
+	github.com/cloudwego/eino-ext/components/tool/googlesearch v0.0.0-20261119070410-f11cd68188c3 // indirect
+	github.com/cloudwego/eino-ext/components/tool/httprequest v0.0.0-20261119070410-f11cd68188c3 // indirect
 	github.com/cloudwego/eino-ext/components/tool/mcp v0.0.9 // indirect
-	github.com/cloudwego/eino-ext/components/tool/searxng v0.0.0-20260916065400-2607f61e807f // indirect
-	github.com/cloudwego/eino-ext/components/tool/sequentialthinking v0.0.0-20260916065400-2607f61e807f // indirect
-	github.com/cloudwego/eino-ext/components/tool/wikipedia v0.0.0-20260916065400-2607f61e807f // indirect
+	github.com/cloudwego/eino-ext/components/tool/searxng v0.0.0-20261119070410-f11cd68188c3 // indirect
+	github.com/cloudwego/eino-ext/components/tool/sequentialthinking v0.0.0-20261119070410-f11cd68188c3 // indirect
+	github.com/cloudwego/eino-ext/components/tool/wikipedia v0.0.0-20261119070410-f11cd68188c3 // indirect
 	github.com/cloudwego/eino-ext/libs/acl/openai v0.1.17 // indirect
 	github.com/corpix/uarand v0.2.0 // indirect
 	github.com/dustin/go-humanize v1.0.1 // indirect
