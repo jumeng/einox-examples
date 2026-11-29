@@ -2,7 +2,7 @@ module github.com/jumeng/einox-examples
 
 go 1.26.1
 
-require github.com/jumeng/einox v0.8.0
+require github.com/jumeng/einox v0.9.0
 
 require (
 	cloud.google.com/go/auth v0.10.0 // indirect
